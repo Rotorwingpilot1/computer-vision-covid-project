@@ -13,3 +13,5 @@ trainlables.csv
 Context
 
 Can you differentiate an X-ray image of a normal person from an unhealthy one? The ability to do so can mean a better diagnosis.
+
+Updates
